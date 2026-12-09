@@ -14,7 +14,7 @@ them; (5) one reading, no jargon, no hype. One idea carried through
 beats a list of small ones.
 
 1. CHOSEN — "Add a 7-day streak badge that unlocks only after seven
-   daily check-ins in a row, so the fear of losing the streak brings
+   daily check-ins in a row, so keeping the streak alive pulls
    people back every day and each completed streak mints a new badge."
    One idea carried through: a badge change inside the existing
    check-in flow; loss aversion pulls people back daily; every
@@ -52,7 +52,7 @@ import os
 
 SENTENCE = (
     "Add a 7-day streak badge that unlocks only after seven daily "
-    "check-ins in a row, so the fear of losing the streak brings "
+    "check-ins in a row, so keeping the streak alive pulls "
     "people back every day and each completed streak mints a new badge."
 )
 
