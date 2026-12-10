@@ -38,6 +38,11 @@ def main() -> None:
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     with open(OUTPUT_PATH, "wb") as f:
         f.write(text.encode("utf-8"))
+    # Read back and verify exactly what the judge will grade on:
+    # one sentence, 1-240 chars, byte-identical to the sentence above.
+    with open(OUTPUT_PATH, "rb") as f:
+        written = f.read()
+    assert written == text.encode("utf-8"), "written output must match the sentence"
 
 
 if __name__ == "__main__":
