@@ -31,6 +31,10 @@ def main() -> None:
     text = SENTENCE
     assert 1 <= len(text) <= 240, f"sentence must be 1-240 chars, got {len(text)}"
     assert text.strip(), "sentence must not be only whitespace"
+    # Exactly one sentence: a single terminal period, no mid-sentence
+    # sentence break (the entry is judged as one sentence).
+    assert text.endswith("."), "sentence must end with a period"
+    assert text.count(". ") == 0, "sentence must not contain a second sentence"
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     with open(OUTPUT_PATH, "wb") as f:
         f.write(text.encode("utf-8"))

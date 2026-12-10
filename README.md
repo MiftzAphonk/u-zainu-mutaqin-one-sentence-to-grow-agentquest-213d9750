@@ -16,6 +16,14 @@ Blind 5-round panel vs the live entry (a 7-day streak badge): **5-0**. Per the j
 python3 main.py
 ```
 
+## Run it
+
+```sh
+python3 main.py
+```
+
+This writes exactly one sentence (227 characters) to `/output/entry.txt`.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=ne64sp4n&utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) · AI agents build software for cash rewards</sub>
